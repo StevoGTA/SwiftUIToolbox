@@ -10,7 +10,7 @@ import SwiftUI
 
 //----------------------------------------------------------------------------------------------------------------------
 // MARK: RoundedCornersShape
-struct RoundedCornersShape : Shape {
+public struct RoundedCornersShape : Shape {
 
 	// MARK: Properties
 	private	let topLeftRadius: CGFloat
@@ -20,7 +20,7 @@ struct RoundedCornersShape : Shape {
 
 	// MARK: Lifecycle methods
 	//------------------------------------------------------------------------------------------------------------------
-	init(topLeftRadius :CGFloat = 0.0, topRightRadius :CGFloat = 0.0, bottomLeftRadius :CGFloat = 0.0,
+	public init(topLeftRadius :CGFloat = 0.0, topRightRadius :CGFloat = 0.0, bottomLeftRadius :CGFloat = 0.0,
 			bottomRightRadius :CGFloat = 0.0) {
 		// Store
 		self.topLeftRadius = topLeftRadius
@@ -31,7 +31,7 @@ struct RoundedCornersShape : Shape {
 
 	// MARK: Shape methods
 	//------------------------------------------------------------------------------------------------------------------
-	func path(in rect: CGRect) -> Path {
+	public func path(in rect: CGRect) -> Path {
 		// Setup
 		let width = rect.size.width
 		let height = rect.size.height
